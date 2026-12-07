@@ -5,8 +5,30 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:BuildMaterialsShop.Windows"
         mc:Ignorable="d"
-        Title="LoginWindow" Height="450" Width="800">
-    <Grid>
-        
+                Title="СтройМатериалы - Авторизация" Height="450" Width="800" WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+    <Grid Background="White">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Width="300">
+            <Image Source="/images/icon.png" Height="80" Margin="0,0,0,20"/>
+
+            <TextBlock Text="Вход в систему" FontSize="22" FontWeight="Bold"
+                       HorizontalAlignment="Center" Margin="0,0,0,20"
+                       Foreground="{StaticResource DarkText}"/>
+
+            <TextBlock Text="Логин:" Margin="0,0,0,5"/>
+            <TextBox x:Name="txtLogin" Height="30" FontSize="14" Padding="5"/>
+
+            <TextBlock Text="Пароль:" Margin="0,10,0,5"/>
+            <PasswordBox x:Name="txtPassword" Height="30" FontSize="14" Padding="5"/>
+
+            <Button Content="Войти" Style="{StaticResource AccentButton}"
+                    Margin="0,25,0,10" Click="BtnLogin_Click"/>
+
+            <Button Content="Войти как гость" Style="{StaticResource SecondaryButton}"
+                    Click="BtnGuest_Click"/>
+
+            <TextBlock x:Name="lblError" Foreground="Red" Margin="0,10,0,0"
+                       HorizontalAlignment="Center" TextWrapping="Wrap"/>
+        </StackPanel>
     </Grid>
 </Window>
