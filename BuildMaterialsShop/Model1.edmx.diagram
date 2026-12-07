@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="6f004a8c19ed46ba9bd2a4ab16c09eb3" Name="Diagram1">
+        <EntityTypeShape EntityType="BuildMaterialsDBModel.Categories" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildMaterialsDBModel.Manufacturers" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildMaterialsDBModel.OrderDetails" Width="1.5" PointX="5.25" PointY="3.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildMaterialsDBModel.Orders" Width="1.5" PointX="3" PointY="10.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildMaterialsDBModel.PickupPoints" Width="1.5" PointX="0.75" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildMaterialsDBModel.Products" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildMaterialsDBModel.Roles" Width="1.5" PointX="1.5" PointY="15.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildMaterialsDBModel.Suppliers" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BuildMaterialsDBModel.Users" Width="1.5" PointX="0.75" PointY="12.125" IsExpanded="true" />
+        <AssociationConnector Association="BuildMaterialsDBModel.FK__Products__Catego__4BAC3F29" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildMaterialsDBModel.FK__Products__Manufa__4D94879B" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildMaterialsDBModel.FK__OrderDeta__Order__5535A963" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildMaterialsDBModel.FK__OrderDeta__Produ__5629CD9C" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildMaterialsDBModel.FK__Orders__PointID__52593CB8" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildMaterialsDBModel.FK__Orders__UserID__5165187F" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildMaterialsDBModel.FK__Products__Suppli__4CA06362" ManuallyRouted="false" />
+        <AssociationConnector Association="BuildMaterialsDBModel.FK__Users__RoleID__440B1D61" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
