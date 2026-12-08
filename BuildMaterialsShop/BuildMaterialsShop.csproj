@@ -171,6 +171,7 @@
       <Generator>EntityModelCodeGenerator</Generator>
       <LastGenOutput>Model1.Designer.cs</LastGenOutput>
     </EntityDeploy>
+    <None Include="docs\BuildMaterialER.pdf" />
     <None Include="Model1.edmx.diagram">
       <DependentUpon>Model1.edmx</DependentUpon>
     </None>
@@ -184,6 +185,8 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
+    <Resource Include="docs\usecase123.png" />
+    <Resource Include="docs\блоксхема.png" />
     <Content Include="images\2G3280.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
